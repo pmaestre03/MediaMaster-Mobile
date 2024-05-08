@@ -159,13 +159,12 @@ $(document).ready(function () {
                         '</div>';
                     $("#details").html(html);
                     $("#searchInfo").val('');
-                } if (window.location.pathname === '/search') {
-                    html +=
-                        '<button id="saveItem" value="' + selectedInfo.id + '">Add to list</button></div></div>';;
-                    $("#details").append(html);
-                    showListsAndAddToLists(selectedInfo.id, category);
-                    $("#searchInfo").val('');
                 }
+                html +=
+                    '<button id="saveItem" value="' + selectedInfo.id + '">Add to list</button></div></div>';;
+                $("#details").append(html);
+                showListsAndAddToLists(selectedInfo.id, category);
+                $("#searchInfo").val('');
                 $("#detailedList").append(html);
             },
             error: function (jqXHR, textStatus, errorThrown) {
@@ -279,9 +278,9 @@ $(document).ready(function () {
             }),
             success: function (data) {
                 if (data.success) {
-                    showNotification('Item added successfully on '+data.lists, 'green');
+                    showNotification('Item added successfully on ' + data.lists, 'green');
                 } else {
-                    showNotification('Item already exists on '+data.lists, 'orange');
+                    showNotification('Item already exists on ' + data.lists, 'orange');
                 }
                 $("input[name='list']").prop('checked', false);
                 list_id = null;
