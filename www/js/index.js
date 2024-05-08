@@ -1,11 +1,10 @@
-var user_mail = localStorage.getItem('user_mail');
-var user_id = localStorage.getItem('user_id');
-var user_name = localStorage.getItem('user_name');
 const localUrl = "../";
 const url = "https://mediamaster.ieti.site";
 
 $(document).ready(function () {
-
+    var user_mail = localStorage.getItem('user_mail');
+    var user_id = localStorage.getItem('user_id');
+    var user_name = localStorage.getItem('user_name');
     if (window.location.pathname === '/search' || window.location.pathname === '/dashboard') {
         if (!user_mail) {
             window.location.href = localUrl + 'index.html';
