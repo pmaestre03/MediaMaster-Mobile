@@ -1,16 +1,18 @@
 var user_mail = localStorage.getItem('user_mail');
 var user_id = localStorage.getItem('user_id');
 var user_name = localStorage.getItem('user_name');
+const localUrl = "../";
+const url = "https://mediamaster.ieti.site";
 
 $(document).ready(function () {
 
     if (window.location.pathname === '/search' || window.location.pathname === '/dashboard') {
         if (!user_mail) {
-            window.location.href = 'https://mediamaster.ieti.site/';
+            window.location.href = localUrl + 'index.html';
         }
     } else if (window.location.pathname === '/login' || window.location.pathname === '/register' || window.location.pathname === '/forgot' || window.location.pathname === '/resetPassword' || window.location.pathname === '/') {
         if (user_mail) {
-            window.location.href = 'https://mediamaster.ieti.site/dashboard';
+            window.location.href = localUrl + 'dashboard.html';
         }
     }
 
@@ -41,7 +43,7 @@ $(document).ready(function () {
                     // Mostrar el indicador de carga
                     $("#contenedor-carga").css("display", "grid");
                     $.ajax({
-                        url: 'https://mediamaster.ieti.site/api/search?category=' + category + '&query=' + query,
+                        url: url + '/api/search?category=' + category + '&query=' + query,
                         dataType: "json",
                         success: function (data) {
                             // Ocultar el indicador de carga
@@ -90,7 +92,7 @@ $(document).ready(function () {
         $("#details").empty();
         var category = $("input[name='category']:checked").val() || category;
         var infoURL = '';
-        infoURL = "https://mediamaster.ieti.site/api/details?category=" + category + "&id=" + (selectedInfo.id ? selectedInfo.id : selectedInfo);
+        infoURL = url + "/api/details?category=" + category + "&id=" + (selectedInfo.id ? selectedInfo.id : selectedInfo);
 
         $.ajax({
             url: infoURL,
@@ -179,12 +181,12 @@ $(document).ready(function () {
         localStorage.removeItem('user_mail');
         localStorage.removeItem('user_id');
         localStorage.removeItem('user_name');
-        window.location.href = 'https://mediamaster.ieti.site/';
+        window.location.href = localUrl + 'index.html';
     });
 
     function getUsersList(user_mail, user_id) {
         $.ajax({
-            url: 'https://mediamaster.ieti.site/viewUserLists',
+            url: url + '/viewUserLists',
             type: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -194,9 +196,10 @@ $(document).ready(function () {
         })
             .done(function (data) {
                 listas = data;
+                html = "";
                 data.forEach(function (list) {
                     $("#myLists").append('<p><a value="' + list.list_id + '" id="' + list.list_id + '">' + list.list_name + '</p>');
-                    html = '<label><input type="checkbox" name="list" value="' + list.list_id + '" id="' + list.list_id + '"> ' + list.list_name + '</label><br>';
+                    html += '<label><input type="checkbox" name="list" value="' + list.list_id + '" id="' + list.list_id + '"> ' + list.list_name + '</label><br>';
                 });
                 $("#addElementOnList").append(html);
             });
@@ -213,9 +216,10 @@ $(document).ready(function () {
         })
             .done(function (data) {
                 listas = data;
+                html = "";
                 data.forEach(function (list) {
                     $("#sharedLists").append('<p><a value="' + list.list_id + '" id="' + list.list_id + '">' + list.list_name + '</p>');
-                    html = '<label><input type="checkbox" name="list" value="' + list.list_id + '" id="' + list.list_id + '"> ' + list.list_name + '</label><br>';
+                    html += '<label><input type="checkbox" name="list" value="' + list.list_id + '" id="' + list.list_id + '"> ' + list.list_name + '</label><br>';
                 });
                 $("#addElementOnList").append(html);
             });
@@ -263,7 +267,7 @@ $(document).ready(function () {
     function saveItem(list_id, category, item_id) {
         //console.log(list_id, category, item_id);
         $.ajax({
-            url: 'https://mediamaster.ieti.site/addMediaToList',
+            url: url + '/addMediaToList',
             type: 'POST',
             headers: {
                 'Content-Type': 'application/json'
@@ -291,7 +295,7 @@ $(document).ready(function () {
         event.preventDefault();
         var list_id = $(this).attr('value');
         localStorage.setItem('list_id', list_id);
-        window.location.href = 'https://mediamaster.ieti.site/viewDetailedList';
+        window.location.href = localUrl + 'viewDetailedList.html';
     });
 
     getUsersList(user_mail, user_id);
