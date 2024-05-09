@@ -11,4 +11,7 @@
     <preference name="iosPersistentFileLocation" value="Library" />
     <allow-intent href="http://*/*" />
     <allow-intent href="https://*/*" />
+    <preference name="Orientation" value="portrait" />
+
+
 </widget>
