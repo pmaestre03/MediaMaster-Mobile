@@ -7,7 +7,6 @@ const url = "https://mediamaster.ieti.site";
 $(document).ready(function () {
 
 
-
     function showNotification(text, color) {
         Toastify({
             text: text,
