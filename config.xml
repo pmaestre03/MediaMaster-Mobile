@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<widget id="io.cordova.hellocordova" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+<widget id="io.cordova.hellocordova" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="https://mediamaster.ieti.site">
     <name>MediaMaster</name>
     <icon src="resources/icon.png" density="ldpi" />
-    <description>MediaMaster app</description>
-    <author email="mediamaster@iesesteveterradas.cat" href="https://cordova.apache.org">
-        Apache Cordova Team
+    <description>WHETHER YOU'RE A CINEPHILE, GAMER, BOOKWORM, OR ALL OF THE ABOVE, MEDIA MASTER IS YOUR ULTIMATE COMPANION FOR EXPLORING, ORGANIZING, AND ENJOYING ENTERTAINMENT IN A WHOLE NEW WAY. JOIN THE COMMUNITY TODAY AND UNLOCK A WORLD OF ENDLESS POSSIBILITIES!</description>
+    <author email="mediamaster@iesesteveterradas.cat" href="https://mediamaster.ieti.site">
+        MediaMaster Team
     </author>
     <content src="index.html" />
     <preference name="AndroidPersistentFileLocation" value="Internal" />
@@ -12,6 +12,6 @@
     <allow-intent href="http://*/*" />
     <allow-intent href="https://*/*" />
     <preference name="Orientation" value="portrait" />
-
-
+    <preference name="AndroidWindowSplashScreenAnimatedIcon" value="resources/splash2.png" />
+    <preference name="AndroidWindowSplashScreenBackground" value="#043603" />
 </widget>
