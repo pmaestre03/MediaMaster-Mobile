@@ -42,7 +42,7 @@ $(document).ready(function () {
             .done(function (data) {
                 $("#mylists").empty();
                 data.forEach(function (list) {
-                    let listContainer = "<div class='see-details'><h3>" + list.list_name + "</h3><ul class='list' id='" + list.list_id + "'></ul></div><p class='overlay-text'>See More</p>";
+                    let listContainer = "<div class='see-details'><h3>" + list.list_name + "</h3><ul class='list' id='" + list.list_id + "'></ul></div>";
 
                     let movieArray = list.movie_id ? list.movie_id.split(",") : [];
                     let seriesArray = list.serie_id ? list.serie_id.split(",") : [];
