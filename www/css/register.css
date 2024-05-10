@@ -92,6 +92,7 @@ body {
 
 .register-body footer {
     grid-area: footer;
+    display: none;
     bottom: 0;
     width: 100%;
     text-align: center;
@@ -103,9 +104,9 @@ body {
     text-align: center;
     color: black;
     display: grid;
-    grid-template-columns: auto 100fr auto;
+    grid-template-rows: auto 1 fr;
     height: 100vh;
-    grid-template-areas: 'header' 'content' 'footer';
+    grid-template-areas: 'header' 'content';
 }
 
 .register-body h1 {
