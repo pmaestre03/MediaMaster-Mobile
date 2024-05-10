@@ -29,12 +29,23 @@ $(document).ready(function () {
         var user = $("#user").val();
         var password = $("#password").val();
         var password2 = $("#password2").val();
+        // Verificar si la contraseña cumple con los requisitos
+        var isValidPassword = checkPassword(password);
+
         if (password !== password2) {
             showNotification('Passwords do not match', 'red');
+        } else if (!isValidPassword) {
+            showNotification('Password must meet the requirements', 'red');
         } else {
             registerUser(email, user, password);
         }
     });
+
+    // Función para verificar si la contraseña cumple con los requisitos
+    function checkPassword(password) {
+        var passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+        return passwordRegex.test(password);
+    }
 
     function registerUser(email, user, password) {
         //console.log(email, user, password);
