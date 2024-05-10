@@ -16,13 +16,13 @@ body {
     margin: 0;
     display: grid;
     gap: 4px;
-    grid-template-rows: auto 40px;
-    grid-template-columns: 250px auto;
-    grid-template-areas:
-        "sidebar main"
-        "sidebar footer";
+    grid-template-rows: 80px auto 40px;
+    grid-template-columns: 1fr;
+    grid-template-areas: 'sidebar' 'main' 'footer';
     height: 100vh;
 }
+
+
 
 #disabledBooks {
     cursor: not-allowed;
@@ -50,6 +50,7 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
 }
 
 .sidebar::after {
@@ -107,7 +108,7 @@ main #search:focus {
 
 /* search bar styles */
 .form__input {
-    width: clamp(120px, 50vw, 420px);
+    width: 75%;
     height: 2.5rem;
     padding: 0 1.25rem;
     border: 1px solid var(--outline-input);
@@ -159,29 +160,24 @@ style the top border. */
 }
 
 .form__label {
+
     font-size: 1rem;
     color: grey;
     display: block;
 
-    /* Moves the label on TOP of the placeholder */
-    /* You'll need to change this as needed */
-    transform: translate(0, -2.8rem);
     transform-origin: 0 0;
-    /* Used later for transitions */
     transition: all 500ms;
     -webkit-user-select: none;
-    /* Safari */
     -ms-user-select: none;
-    /* IE 10 and IE 11 */
     user-select: none;
-    /* Standard syntax */
-
-    /* THIS PART IS IMPORTANT! */
-    /* This line prevents the label from being selected.*/
-    /* This is crucial because if this line doesn't exist, users can
-   click on the label, instead of the input field. That's bad UX! */
     pointer-events: none;
     padding-left: 2.5vh;
+
+    padding-left: 0;
+    transform: translateY(-5rem) scale(1);
+    color: var(--main-green);
+    margin-top: -7%;
+    text-align: center;
 }
 
 main .radio-image-group {
@@ -240,7 +236,7 @@ main .radio-image-group {
     display: flex;
 
     /* Nuevo */
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
 }
 
@@ -321,14 +317,7 @@ main .radio-image-group {
     background-color: rgb(212, 212, 212);
 }
 
-#options nav {
-    display: flex;
-    justify-content: flex-end;
-    align-self: end;
-    flex-direction: column;
-    align-items: center;
-    margin-bottom: 5px;
-}
+
 
 #addToLists {
     background-color: var(--hover-green);
@@ -368,15 +357,10 @@ main .radio-image-group {
     text-align: center;
 }
 
-
-
-#lists {
-    text-align: center;
-}
-
 #myLists,
 #sharedLists {
     display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 
 #myLists a,
@@ -393,94 +377,26 @@ main .radio-image-group {
 }
 
 .navigation {
-    display: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: var(--main-green);
+    color: white;
+    font-size: 20px;
 }
 
-@media (max-width: 480px) {
-    .layout {
-        grid-template-rows: 80px auto 40px;
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            'sidebar' 'main' 'footer';
-    }
-
-    .navigation {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 10px 20px;
-        background-color: var(--main-green);
-        color: white;
-        font-size: 20px;
-    }
-
-    #myLists {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    main .search-container {
-        margin: 20px;
-    }
-
-    .form__input {
-        width: 75%
-    }
-
-    .form__label {
-        padding-left: 0;
-        transform: translateY(-4.50rem) scale(1);
-        color: var(--main-green);
-        margin-top: -7%;
-        text-align: center;
-    }
-
-    #lists {
-        display: none;
-    }
-
-    #options nav {
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-        width: 100%;
-        flex-direction: row;
-    }
-
-    .info {
-        flex-direction: column;
-    }
-
-    #signOutLogo {
-        width: 20px;
-        height: 20px;
-        vertical-align: middle;
-    }
-
-    a {
-        text-decoration: none;
-        color: inherit;
-        transition: opacity 0.5s;
-    }
-
-    .sidebar {
-        display: none;
-    }
-
-    .sidebar a {
-        margin: 0;
-        margin-top: 5px;
-        width: 150px;
-    }
-
-    .sidebar a:first-child {
-        margin-right: 5px;
-    }
-
-    footer p {
-        font-size: 12.5px;
-    }
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: opacity 0.5s;
 }
 
+#signOutLogo {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
 
 #successNotification {
     grid-area: title;
@@ -495,6 +411,7 @@ main .radio-image-group {
 #addElementOnList {
     display: grid;
     grid-template-columns: auto auto auto auto;
+
 }
 
 #allLists {

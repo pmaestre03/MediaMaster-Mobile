@@ -143,14 +143,6 @@ $(document).ready(function () {
                         '<p><strong>Genres:</strong> ' + data.genres.map(genre => genre.name).join(', ') + '</p>' +
                         '<p><strong>Franchises:</strong> ' + data.franchises.map(franchise => franchise.name).join(', ') + '</p>';
                 }
-                if (!user_mail) {
-                    html +=
-                        '</div>' +
-                        '</div>' +
-                        '</div>';
-                    $("#details").html(html);
-                    $("#searchInfo").val('');
-                }
                 html +=
                     '<button id="saveItem" value="' + selectedInfo.id + '">Add to list</button></div></div>';;
                 $("#details").append(html);
