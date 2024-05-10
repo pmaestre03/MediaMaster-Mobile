@@ -301,7 +301,7 @@ $(document).ready(function () {
         $("body").css('overflow', 'hidden');
         $(".layout").css('filter', 'blur(5px)');
         $(".layout").addClass('disable-buttons');
-        $('.see-details').off('click');
+        $('#mylists, #mySharedLists').off('click', '.see-details');
 
     });
 
@@ -312,7 +312,7 @@ $(document).ready(function () {
         $(".layout").css('filter', 'blur(0)');
         $(".layout").removeClass('disable-buttons');
         $("#listName").val('');
-        $('.see-details').on('click');
+        $('#mylists, #mySharedLists').on('click', '.see-details');
     });
 
     $("#createListInput").on('click', function (event) {
