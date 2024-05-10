@@ -288,7 +288,6 @@ $(document).ready(function () {
         });
     }
 
-
     function displayPosters(imagesArray, ulId) {
         imagesArray.forEach(url => {
             $("#" + ulId).append("<li><img class='poster' src='" + url + "'></li>");
@@ -299,17 +298,21 @@ $(document).ready(function () {
     $(".createList, .createList").on('click', function (event) {
         event.preventDefault();
         $("#createListDiv").css('display', 'grid');
+        $("body").css('overflow', 'hidden');
         $(".layout").css('filter', 'blur(5px)');
         $(".layout").addClass('disable-buttons');
-    });
+        $('.see-details').off('click');
 
+    });
 
     $("#closeListsView").on('click', function (event) {
         event.preventDefault();
         $("#createListDiv").css('display', 'none');
+        $("body").css('overflow', 'auto');
         $(".layout").css('filter', 'blur(0)');
-        $("#listName").val('');
         $(".layout").removeClass('disable-buttons');
+        $("#listName").val('');
+        $('.see-details').on('click');
     });
 
     $("#createListInput").on('click', function (event) {

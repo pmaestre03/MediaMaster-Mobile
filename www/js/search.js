@@ -216,10 +216,19 @@ $(document).ready(function () {
         $("#saveItem").on('click', function (event) {
             //console.log(item_id);
             $("#addToLists").css('display', 'grid');
-
             $(".layout").css('filter', 'blur(5px)');
+            $("body").css('overflow', 'hidden');
             $(".layout").addClass('disable-buttons');
         });
+
+        $("#closeListsView").on('click', function (event) {
+            event.preventDefault();
+            $("#addToLists").css('display', 'none');
+            $(".layout").css('filter', 'blur(0)');
+            $("body").css('overflow', 'auto');
+            $(".layout").removeClass('disable-buttons');
+        });
+
 
         $("#saveToList").on('click', function (event) {
             event.preventDefault();
@@ -238,12 +247,7 @@ $(document).ready(function () {
             });
         });
 
-        $("#closeListsView").on('click', function (event) {
-            event.preventDefault();
-            $(".layout").css('filter', 'blur(0)');
-            $("#addToLists").css('display', 'none');
-            $(".layout").removeClass('disable-buttons');
-        });
+
     }
 
     function saveItem(list_id, category, item_id) {
