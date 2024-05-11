@@ -6,7 +6,6 @@ const url = "https://mediamaster.ieti.site";
 
 $(document).ready(function () {
 
-
     function showNotification(text, color) {
         Toastify({
             text: text,
@@ -22,6 +21,9 @@ $(document).ready(function () {
             onClick: function () { } // Callback after click
         }).showToast();
     }
+
+    
+
 
     $("#registerForm").on('submit', function (event) {
         event.preventDefault();

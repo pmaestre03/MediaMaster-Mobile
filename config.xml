@@ -12,7 +12,6 @@
     <allow-intent href="http://*/*" />
     <allow-intent href="https://*/*" />
     <preference name="Orientation" value="portrait" />
-    <preference name="Andr    /* Muestra el botón en dispositivos móviles */
-oidWindowSplashScreenAnimatedIcon" value="resources/splash2.png" />
+    <preference name="AndroidWindowSplashScreenAnimatedIcon" value="resources/splash2.png" />
     <preference name="AndroidWindowSplashScreenBackground" value="#043603" />
 </widget>

@@ -72,7 +72,7 @@ $(document).ready(function () {
                         ids.games.push(parseInt(id));
                     });
 
-                    var selectedPosters = selectRandomElements(ids, 5);
+                    var selectedPosters = selectRandomElements(ids, 3);
                     //console.log(selectedPosters);
 
                     if (isEmpty(ids)) { // meter feedback al usuario de que la lista esta vacia
@@ -146,7 +146,7 @@ $(document).ready(function () {
                         ids.games.push(parseInt(id));
                     });
 
-                    var selectedPosters = selectRandomElements(ids, 5);
+                    var selectedPosters = selectRandomElements(ids, 3);
                     //console.log(selectedPosters);
 
                     if (isEmpty(ids)) { // meter feedback al usuario de que la lista esta vacia

@@ -39,7 +39,7 @@ DASHBOARD.HTML
 .dashboard-body .list {
     list-style: none;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
 
     flex-direction: row;
     margin: 25px;
