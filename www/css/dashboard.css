@@ -1,0 +1,211 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Anta", sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --main-green: #067202;
+    --secondary-green: #0c9c07;
+    --hover-green: #043603;
+    --outline-input: #c2c8d0;
+}
+
+/* ======================================================================================
+DASHBOARD.HTML
+========================================================================================*/
+.dashboard-body main {
+    text-align: center;
+}
+
+.dashboard-body ul {
+    padding: 0;
+}
+
+.dashboard-body a {
+    display: flex;
+    text-decoration: none;
+    /* Quita el subrayado predeterminado */
+    color: inherit;
+    transition: opacity 0.5s;
+}
+
+.dashboard-body h3 {
+    margin-top: 60px;
+}
+
+
+.dashboard-body .list {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+
+    flex-direction: row;
+    margin: 25px;
+    overflow-x: auto;
+}
+
+.dashboard-body .list .poster {
+    height: 400px;
+    margin: 0 25px;
+    border-radius: 15px;
+}
+
+.dashboard-body #signOutLogo {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.dashboard-body .get-started-button {
+    background-color: var(--main-green);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 25px;
+    transition: color 0.5s ease, background-color 0.5s ease;
+    margin: auto;
+    max-width: fit-content;
+}
+
+.dashboard-body .get-started-button:hover {
+    background-color: var(--hover-green);
+    color: white;
+}
+
+.dashboard-body .empty-feedback {
+    font-size: 30px;
+}
+
+.dashboard-body #createListLogo {
+    width: 34px;
+
+}
+
+/* Cambios Pau */
+#createListDiv {
+    background-color: var(--hover-green);
+    border-radius: 15px;
+    color: #fff;
+    display: none;
+    align-items: center;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid var(--main-green);
+    width: 500px;
+    height: 250px;
+    padding: 20px;
+    overflow-y: auto;
+    max-width: 500px;
+    max-height: fit-content;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto 1fr;
+    grid-template-areas:
+        'title'
+        'myLists'
+        'saveToList';
+    justify-items: center;
+    width: 75%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: var(--main-green);
+    color: white;
+    font-size: 20px;
+}
+
+#createList {
+    cursor: pointer;
+    display: flex;
+    /* Usa flexbox */
+    align-items: center;
+}
+
+.see-details {
+    cursor: pointer;
+}
+
+.mobile-menu-btn {
+    display: none;
+    /* Oculta el botón en pantallas más grandes */
+}
+
+.navigation {
+    display: block;
+}
+
+.navigation ul {
+    display: none;
+}
+
+.navigation ul li {
+    display: inline;
+    margin: 0 5px;
+}
+
+.navigation ul li:first-child {
+    margin: 0;
+}
+
+.navigation ul li:last-child {
+    margin: 0;
+}
+
+a {
+    font-size: 15px;
+}
+
+#submitElements {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#closeListsView {
+    background-color: red
+}
+
+#createListInput {
+    background-color: #0c9c07
+}
+
+#createListInput,
+#closeListsView {
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 0 20px;
+}
+
+.form__input[type="text"] {
+    width: 200px;
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    border: 2px solid var(--outline-input);
+    border-radius: 5px;
+    background-color: transparent;
+    color: #fff;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.dashboard-body {
+    /* Deshabilita el scroll vertical */
+    white-space: nowrap;
+    /* Evita que los elementos se envuelvan a la siguiente línea */
+}
+
+.mobile-menu-btn {
+    display: block;
+    /* Muestra el botón en dispositivos móviles */
+    cursor: pointer;
+}
