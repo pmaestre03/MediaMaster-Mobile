@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="db6e74ad-6511-4d0f-bf1a-a0e31b18421e" name="Changes" comment="arreglo login app">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/CORDOVA-APP.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/CORDOVA-APP.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.xml" beforeDir="false" afterPath="$PROJECT_DIR$/config.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/dashboard.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/dashboard.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/forgot.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/forgot.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/login.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/login.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/register.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/register.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/resetPassword.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/resetPassword.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/search.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/search.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/css/viewDetailedList.css" beforeDir="false" afterPath="$PROJECT_DIR$/www/css/viewDetailedList.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/forgot.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/forgot.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/dashboard.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/dashboard.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/forgot_password.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/forgot_password.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/login.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/register.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/register.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/reset_password.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/reset_password.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/search.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/search.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/toastifyNotifications.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/toastifyNotifications.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/js/viewDetailedList.js" beforeDir="false" afterPath="$PROJECT_DIR$/www/js/viewDetailedList.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/register.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/resetPassword.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/resetPassword.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/search.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/search.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/viewDetailedList.html" beforeDir="false" afterPath="$PROJECT_DIR$/www/viewDetailedList.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2gCRg6tqEHS8vgdVBYLA14pYgha" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.MediaMaster.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;pre&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/pauma/Desktop/CORDOVA-APP/package-assets&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;AndroidSdkUpdater&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\pauma\Desktop\CORDOVA-APP\package-assets" />
+      <recent name="C:\Users\pauma\Desktop\CORDOVA-APP\resources" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\pauma\Desktop\CORDOVA-APP\resources" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Unnamed" type="Application" factoryName="Application" nameIsGenerated="true">
+      <module name="CORDOVA-APP" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="db6e74ad-6511-4d0f-bf1a-a0e31b18421e" name="Changes" comment="" />
+      <created>1715199681994</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1715199681994</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="arreglo login app" />
+    <option name="LAST_COMMIT_MESSAGE" value="arreglo login app" />
+  </component>
+</project>
